@@ -5187,6 +5187,14 @@
     "featured": false
   },
   {
+    "name": "Rounding Solver",
+    "url": "https://roundingsolver.com",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free rounding tool run by Sami Ullah, with rounding guides that explain how to round numbers step by step.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
